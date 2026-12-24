@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T13:37:50.667859+00:00",
+  "checked_at": "2026-12-24T13:43:02.105195+00:00",
   "upstream": "scamsniffer/scam-database",
   "upstream_branch": "main",
-  "upstream_commit": "a638d530cfe7f9e0dbc2630f5bb5cc6a383d7e36",
+  "upstream_commit": "ebe4f18e32f296ba2831cc36e9a4641764095fea",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
